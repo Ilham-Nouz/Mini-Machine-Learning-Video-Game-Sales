@@ -66,7 +66,3 @@ UAS_MachineLearning/
 ## 🛠️ Tech Stack
 
 `pandas` · `scikit-learn` · `matplotlib` · `joblib`
-
----
-
-📹 Video penjelasan: [link YouTube di sini]
