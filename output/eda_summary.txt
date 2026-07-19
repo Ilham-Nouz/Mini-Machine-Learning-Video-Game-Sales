@@ -1,0 +1,20 @@
+=== RINGKASAN EXPLORATORY DATA ANALYSIS (EDA) ===
+
+Jumlah baris setelah cleaning : 16327
+Jumlah kolom                  : 11
+
+Statistik deskriptif kolom penjualan:
+           NA_Sales      EU_Sales      JP_Sales   Other_Sales  Global_Sales
+count  16327.000000  16327.000000  16327.000000  16327.000000  16327.000000
+mean       0.265415      0.147554      0.078661      0.048325      0.540232
+std        0.821591      0.508766      0.311557      0.189885      1.565732
+min        0.000000      0.000000      0.000000      0.000000      0.010000
+25%        0.000000      0.000000      0.000000      0.000000      0.060000
+50%        0.080000      0.020000      0.000000      0.010000      0.170000
+75%        0.240000      0.110000      0.040000      0.040000      0.480000
+max       41.490000     29.020000     10.220000     10.570000     82.740000
+
+Catatan penting:
+- Global_Sales = NA_Sales + EU_Sales + JP_Sales + Other_Sales (identitas matematis).
+  Karena itu EU_Sales/JP_Sales/Other_Sales SENGAJA TIDAK dipakai sebagai fitur
+  model (menghindari data leakage). Fitur yang dipakai: NA_Sales, Year, Genre.

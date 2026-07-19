@@ -1,0 +1,25 @@
+=== LAPORAN ANALISIS KOMPREHENSIF MINI MACHINE LEARNING ===
+Dataset : Video Game Sales (Kaggle)
+Fitur   : NA_Sales, Year, Genre (one-hot)
+Target  : Global_Sales
+======================================================================
+
+[1] PERBANDINGAN MODEL (5-Fold Cross-Validation R2 di data training)
+    - Linear Regression   : 0.8542
+    - Random Forest       : 0.8937  <-- terpilih
+
+[2] METRIK EVALUASI DI DATA TEST (semua model)
+    - Linear Regression   : MSE=0.3364  |  R2=0.9213
+    - Random Forest       : MSE=1.0174  |  R2=0.7619
+
+    Model terbaik: Random Forest (MSE=1.0174, R2=0.7619)
+
+[3] INTERPRETASI HASIL
+    - Nilai R2 sebesar 0.7619 mengindikasikan bahwa sekitar 76.19%
+      variasi Global_Sales dapat dijelaskan oleh NA_Sales, Year, dan Genre.
+    - EU_Sales/JP_Sales/Other_Sales sengaja TIDAK dipakai sebagai fitur karena
+      Global_Sales adalah hasil penjumlahannya (data leakage jika dipakai).
+
+[4] INSIGHT DATA BISNIS
+    - Pasar Amerika Utara menyumbang sekitar 49.13% dari seluruh
+      penjualan video game di dunia, sehingga NA_Sales jadi prediktor kuat.
