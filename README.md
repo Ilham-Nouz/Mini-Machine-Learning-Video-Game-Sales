@@ -4,6 +4,10 @@ Mini Machine Learning project untuk memprediksi **Penjualan Global (Global Sales
 
 Dataset: [Video Game Sales](https://www.kaggle.com/datasets/gregorut/videogamesales) (Kaggle) — 16.598 baris data.
 
+- Dibuat oleh:
+- Nama   : [Ilham Aditya Pratama]
+- NIM    : [25.11.6407]
+
 ## 📊 Preview
 
 ![Dashboard](output/grafik_output.png)
